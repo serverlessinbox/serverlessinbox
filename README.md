@@ -1,8 +1,8 @@
 # ServerlessInbox
 
-**A complete JMAP email server that runs serverless in your own AWS account — modelled at under $1 a month.**
+**A complete JMAP email server that runs serverless in your own AWS account — about $1 a month for a personal install.**
 
-ServerlessInbox is email the way serverless should work: no servers to patch, no idle compute to pay for, nothing running when nobody is mailing. Lambda, DynamoDB, SQS and SES do the work; you pay for what you use. For a small company the modelled AWS bill is about $0.77 a month, and an idle deployment is the price of your Route 53 hosted zone — roughly $0.50. Those are [calculated figures with the workload and unit prices shown](https://docs.serverlessinbox.com/tutorials/#cost-estimate), not measurements from a production fleet.
+ServerlessInbox is email the way serverless should work: no servers to patch, no idle compute to pay for, nothing running when nobody is mailing. Lambda, DynamoDB, SQS and SES do the work; you pay for what you use. A personal install costs about $1 a month in AWS charges, plus about $0.25 per mailbox at normal volume, and an idle deployment costs about $0.80. The [full cost model, with the workload and unit prices shown](https://docs.serverlessinbox.com/tutorials/#cost-estimate), says which figures are measured and which are calculated.
 
 It speaks [JMAP](https://jmap.io) (RFC 8620 / 8621) — a modern, stateless, JSON email API — so it is as much an email *engine* for your own tooling and integrations as it is a mailbox.
 
@@ -87,7 +87,7 @@ The [discussions](https://github.com/orgs/serverlessinbox/discussions) are the p
 
 Three things are worth more to this project than a star:
 
-1. **Your actual AWS bill**, broken down by service, after a month of real use. The [cost estimate](https://docs.serverlessinbox.com/tutorials/#cost-estimate) is calculated, not measured — help turn it into measured data.
+1. **Your actual AWS bill**, broken down by service, after a month of real use. The [cost estimate](https://docs.serverlessinbox.com/tutorials/#cost-estimate) is partly measured — help turn the rest into measured data.
 2. **Where the install tripped you up**, even if you worked it out. Especially anything the docs told you that turned out to be wrong.
 3. **Which JMAP client you got working**, and which you couldn't. No third-party client has been formally verified yet.
 
