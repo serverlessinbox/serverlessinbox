@@ -36,7 +36,7 @@ One deployment serves one organisation. Tenant isolation is enforced in the data
 
 The project's own mail runs on ServerlessInbox.
 
-**Not yet if** you need to get your mail out again (export), run several organisations from one deployment, or have someone to call at 3am.
+**Not yet if** you need to run several organisations from one deployment, or have someone to call at 3am.
 
 ## Install
 
@@ -65,7 +65,7 @@ Core mail is the finished part. The items below are not, in no particular order.
 
 | On the way | Where it stands |
 |---|---|
-| **Export** | Import from another provider over IMAP is available; export is not yet — until it lands, mail moves out through the JMAP API. |
+| **Export** | Import from another provider over IMAP and export of your mail are both available. |
 | **MCP server** | Letting an AI assistant work with your mailbox over the Model Context Protocol is largely built, but not yet verified end to end. Access tokens, its former blocker, now exist. |
 | **Malware and authentication verdicts affecting routing** | SES scans inbound mail and records its verdict on the message, but placement does not use it yet: mail SES flags as carrying malware is delivered to the inbox rather than to junk. SPF, DKIM and DMARC results are recorded and visible in the same way, and likewise do not affect routing yet. The spam verdict is the one that does — spam goes to junk today. |
 | **Date-range search** | Full-text search works; filtering results by "before" and "after" does not yet. |
@@ -77,7 +77,7 @@ Core mail is the finished part. The items below are not, in no particular order.
 
 Three things about a deployment's terms, rather than its features:
 
-- **No lock-in.** Any subscription will always be endable each month — no annual commitment, no term to sit out. Your mail never depends on us: cancelling is safe, and mail is never lost. You should keep paying because you like the product, not because leaving is expensive. Export is on the roadmap above for the same reason.
+- **No lock-in.** Any subscription will always be endable each month — no annual commitment, no term to sit out. Your mail never depends on us: cancelling is safe, and mail is never lost. You should keep paying because you like the product, not because leaving is expensive. Export is available for the same reason.
 - **Pay per active account, with a free allowance.** A free tier always exists: the first 2 active accounts each month are free. An account is active in a month when it sends mail or is used by a client, script or token; receiving alone does not count. Deployments created before the beta closes keep 10 free active accounts for good, so testing now is what secures multi-account use later. See the [licence model](https://docs.serverlessinbox.com/explanation/license-model/).
 - **Updates arrive on their own by default.** The `artifactTracking` parameter defaults to `minor`, so a deployment picks up patch releases within its current minor version automatically (fixes and maintenance, no new features). Set it to `pinned` at install time if you'd rather decide yourself — worth doing during a beta.
 
@@ -89,7 +89,7 @@ Three things are worth more to this project than a star:
 
 1. **Your actual AWS bill**, broken down by service, after a month of real use. The [cost estimate](https://docs.serverlessinbox.com/tutorials/#cost-estimate) is partly measured — help turn the rest into measured data.
 2. **Where the install tripped you up**, even if you worked it out. Especially anything the docs told you that turned out to be wrong.
-3. **Which JMAP client you got working**, and which you couldn't. No third-party client has been formally verified yet.
+3. **Which JMAP client you got working**, and which you couldn't. Boogie Mail, Jovra and Epistles are known to work.
 
 Post any of it in [Discussions](https://github.com/orgs/serverlessinbox/discussions), or open an [issue](../../issues/new/choose).
 
